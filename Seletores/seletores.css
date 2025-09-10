@@ -1,0 +1,16 @@
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+h1,
+p{
+    color: rgb(255, 0, 0)
+}
+
+p a {
+    color: green;
+}
+
+p2 a {
+    color:black
+}

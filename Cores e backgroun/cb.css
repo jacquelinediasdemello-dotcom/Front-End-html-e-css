@@ -1,0 +1,10 @@
+h1 {
+    color: black;
+    background-color: rgb(65, 144, 212);
+}
+
+h2,
+a {
+    color: blue;
+    background-color: blueviolet;
+}
