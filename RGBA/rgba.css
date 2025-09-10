@@ -1,0 +1,15 @@
+.a1 {
+  color: rgba(0, 0, 0, 0.8); /* preto 80% visível */
+}
+
+.a2 {
+  color: rgba(0, 0, 0, 0.6); /* preto 60% visível */
+}
+
+.a3 {
+  color: rgba(0, 0, 0, 0.4); /* preto 40% visível */
+}
+
+.desing {
+  color: rgba(0, 0, 0, 0.1); /* preto 10% visível */
+}
